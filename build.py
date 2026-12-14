@@ -41,6 +41,7 @@ def main():
         sys.exit("data.json 의 items 가 비어 있습니다.")
 
     cards = []
+    cats = []
     errors = []
     for i, it in enumerate(items, start=1):
         missing = [k for k in ("name", "note", "listPrice", "salePrice", "url", "image") if not it.get(k)]
@@ -58,38 +59,40 @@ def main():
 
         rate = round((1 - sp / lp) * 100)
         name = html.escape(it["name"])
+        cat = it.get("category", "추천템")
         first = i == 1
+        search = " ".join([it["name"], cat, it.get("note", "")]).lower()
+        cats.append(cat)
         cards.append(
-            '    <article class="card">\n'
-            '      <a class="thumb" href="{url}" target="_blank" rel="sponsored noopener noreferrer" aria-label="{name}">\n'
-            '        <img src="{img}" alt="{name}" width="640" height="640" loading="{lazy}"{prio} decoding="async">\n'
-            '        <span class="rank">{rank:02d}</span>\n'
-            '        <span class="rate-pill">{rate}%</span>\n'
-            '      </a>\n'
-            '      <div class="body">\n'
-            '        <span class="cat">{cat}</span>\n'
-            '        <h3 class="name">{name}</h3>\n'
-            '        <p class="note">{note}</p>\n'
-            '        <div class="prices">\n'
-            '          <span class="was">{lp}원</span>\n'
-            '          <span class="rate">{rate}%</span>\n'
-            '          <span class="price">{sp}<small>원</small></span>\n'
-            '        </div>\n'
-            '        <a class="cta" href="{url}" target="_blank" rel="sponsored noopener noreferrer">\n'
-            '          쿠팡에서 최저가 보기\n'
-            '          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"'
-            ' stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13M12 5l7 7-7 7"/></svg>\n'
+            '      <article class="item" data-cat="{cat}" data-search="{search}">\n'
+            '        <a class="item-link" href="{url}" target="_blank" rel="sponsored noopener noreferrer" aria-label="{name}">\n'
+            '          <span class="thumb">\n'
+            '            <img src="{img}" alt="{name}" width="86" height="86" loading="{lazy}"{prio} decoding="async">\n'
+            '            <span class="rank">{rank}</span>\n'
+            '          </span>\n'
+            '          <span class="info">\n'
+            '            <span class="head"><span class="cat">{cat}</span><span class="rate">{rate}%</span></span>\n'
+            '            <span class="name">{name}</span>\n'
+            '            <span class="note">{note}</span>\n'
+            '            <span class="price-row">\n'
+            '              <span class="was">{lp}원</span>\n'
+            '              <span class="price">{sp}<small>원</small></span>\n'
+            '              <span class="go">최저가 보기'
+            ' <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"'
+            ' stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13M12 5l7 7-7 7"/></svg></span>\n'
+            '            </span>\n'
+            '          </span>\n'
             '        </a>\n'
-            '      </div>\n'
-            '    </article>\n'.format(
+            '      </article>\n'.format(
                 url=html.escape(it["url"], quote=True),
                 name=name,
+                search=html.escape(search, quote=True),
                 img=html.escape(it["image"], quote=True),
                 lazy="eager" if first else "lazy",
                 prio=' fetchpriority="high"' if first else "",
                 rank=i,
                 rate=rate,
-                cat=html.escape(it.get("category", "추천템")),
+                cat=html.escape(cat),
                 note=html.escape(it["note"]),
                 lp=fmt(lp),
                 sp=fmt(sp),
@@ -98,6 +101,14 @@ def main():
 
     if errors:
         sys.exit("\n".join(["data.json 검사 실패:"] + errors))
+
+    uniq = []
+    for c in cats:
+        if c not in uniq:
+            uniq.append(c)
+    chips = ['<button type="button" class="chip" data-cat="전체" aria-pressed="true">전체</button>']
+    chips += ['<button type="button" class="chip" data-cat="{}" aria-pressed="false">{}</button>'.format(
+        html.escape(c, quote=True), html.escape(c)) for c in uniq]
 
     dates = sorted(it.get("added", "") for it in items if it.get("added"))
     updated = human_date(dates[-1]) if dates else human_date(date.today().isoformat())
@@ -115,6 +126,7 @@ def main():
            .replace("{{COUNT}}", str(len(items)))
            .replace("{{OGIMAGE}}", html.escape(og_image, quote=True))
            .replace("{{SITE_URL}}", html.escape(SITE_URL, quote=True))
+           .replace("{{CHIPS}}", "".join(chips))
            .replace("{{CARDS}}", "\n".join(cards)))
 
     header = ("<!doctype html>\n<!-- index.html 은 data.json 에서 자동 생성됩니다. "
