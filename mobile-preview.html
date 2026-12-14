@@ -20,7 +20,11 @@
 <body>
   <div class="stage">
     <div class="cap"><b>csdeal185.github.io</b> · 모바일 화면(390×844)</div>
-    <div class="phone"><iframe class="screen" src="./" title="csdeal185 모바일 미리보기"></iframe></div>
+    <div class="phone"><iframe class="screen" id="screen" src="./" title="csdeal185 모바일 미리보기"></iframe></div>
   </div>
+  <script>
+    // 항상 최신 빌드를 보여주도록 캐시를 우회한다(저장소 설정은 그대로).
+    document.getElementById('screen').src = './?_=' + Date.now();
+  </script>
 </body>
 </html>
