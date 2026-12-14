@@ -31,6 +31,19 @@ def human_date(iso):
     return "{}월 {}일({})".format(m, d, WEEKDAY[date(y, m, d).weekday()])
 
 
+def stamp_of(it):
+    """상품의 가격 확인 시각을 '12.14 19:16 기준' 형태로."""
+    raw = it.get("priceCheckedAt") or (it.get("added", "") + "T09:00")
+    try:
+        y, rest = raw.split("-", 1)
+        mo, rest = rest.split("-", 1)
+        d = rest[:2]
+        hm = rest.split("T", 1)[1][:5] if "T" in rest else "09:00"
+        return "{}.{} {} 기준".format(mo.lstrip("0") or "0", d, hm)
+    except Exception:
+        return ""
+
+
 def main():
     with open(os.path.join(ROOT, "data.json"), encoding="utf-8") as f:
         data = json.load(f)
@@ -71,7 +84,7 @@ def main():
             '            <span class="rank">{rank}</span>\n'
             '          </span>\n'
             '          <span class="info">\n'
-            '            <span class="head"><span class="cat">{cat}</span><span class="rate">{rate}%</span></span>\n'
+            '            <span class="head"><span class="cat">{cat}</span><span class="rate">{rate}%</span><span class="stamp">{stamp}</span></span>\n'
             '            <span class="name">{name}</span>\n'
             '            <span class="note">{note}</span>\n'
             '            <span class="price-row">\n'
@@ -92,6 +105,7 @@ def main():
                 prio=' fetchpriority="high"' if first else "",
                 rank=i,
                 rate=rate,
+                stamp=stamp_of(it),
                 cat=html.escape(cat),
                 note=html.escape(it["note"]),
                 lp=fmt(lp),
@@ -111,6 +125,8 @@ def main():
         html.escape(c, quote=True), html.escape(c)) for c in uniq]
 
     dates = sorted(it.get("added", "") for it in items if it.get("added"))
+    stamps = sorted(it.get("priceCheckedAt", "") for it in items if it.get("priceCheckedAt"))
+    price_ref = stamps[-1] if stamps else ""
     updated = human_date(dates[-1]) if dates else human_date(date.today().isoformat())
     og_image = SITE_URL + items[0]["image"]
 
@@ -123,6 +139,7 @@ def main():
            .replace("{{DISCLOSURE}}", html.escape(brand["disclosure"]))
            .replace("{{INSTAGRAM}}", html.escape(brand["instagram"], quote=True))
            .replace("{{UPDATED}}", updated)
+           .replace("{{PRICE_REF}}", stamp_of({"priceCheckedAt": price_ref}))
            .replace("{{COUNT}}", str(len(items)))
            .replace("{{OGIMAGE}}", html.escape(og_image, quote=True))
            .replace("{{SITE_URL}}", html.escape(SITE_URL, quote=True))

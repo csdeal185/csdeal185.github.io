@@ -16,7 +16,8 @@
       "listPrice": 49500,
       "salePrice": 23690,
       "url": "https://link.coupang.com/a/jtpzKhfefY",
-      "image": "assets/humidifier-homplanet.jpg"
+      "image": "assets/humidifier-homplanet.jpg",
+      "priceCheckedAt": "2026-12-14T19:16+09:00"
     },
     {
       "id": "runiss-partition-heater-3side-gray",
@@ -27,7 +28,8 @@
       "listPrice": 59900,
       "salePrice": 33310,
       "url": "https://link.coupang.com/a/jtpA4kY95U",
-      "image": "assets/foot-heater-runiss.jpg"
+      "image": "assets/foot-heater-runiss.jpg",
+      "priceCheckedAt": "2026-12-14T19:06+09:00"
     },
     {
       "id": "hanil-electric-blanket-double",
@@ -38,7 +40,8 @@
       "listPrice": 79900,
       "salePrice": 35890,
       "url": "https://link.coupang.com/a/jsGvOHVFJY",
-      "image": "assets/electric-blanket-hanil.jpg"
+      "image": "assets/electric-blanket-hanil.jpg",
+      "priceCheckedAt": "2026-12-14T09:17+09:00"
     },
     {
       "id": "thermos-new-daily-tumbler-500-choco",
@@ -49,7 +52,8 @@
       "listPrice": 39500,
       "salePrice": 25920,
       "url": "https://link.coupang.com/a/jsGy5pbSZU",
-      "image": "assets/tumbler-thermos.jpg"
+      "image": "assets/tumbler-thermos.jpg",
+      "priceCheckedAt": "2026-12-14T08:39+09:00"
     }
   ]
 }

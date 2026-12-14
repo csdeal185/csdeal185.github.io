@@ -15,7 +15,7 @@ import os
 import re
 import subprocess
 import sys
-from datetime import date
+from datetime import date, datetime, timedelta, timezone
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 
@@ -74,6 +74,7 @@ def main():
     data["items"].insert(0, {
         "id": item_id,
         "added": date.today().isoformat(),
+        "priceCheckedAt": datetime.now(timezone(timedelta(hours=9))).replace(microsecond=0).isoformat(),
         "category": a.category,
         "name": a.name,
         "note": a.note,
