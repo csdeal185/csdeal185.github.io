@@ -13,7 +13,7 @@ import sys
 from datetime import date
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
-SITE_URL = "https://edpm1284-alt.github.io/csdeal185/"
+SITE_URL = "https://csdeal185.github.io/"
 WEEKDAY = ["월", "화", "수", "목", "금", "토", "일"]
 ALLOWED_URL_PREFIX = ("https://link.coupang.com/", "https://www.coupang.com/", "https://coupa.ng/")
 
