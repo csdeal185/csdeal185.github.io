@@ -8,6 +8,30 @@
   },
   "items": [
     {
+      "id": "5200mah-2026-12-15",
+      "added": "2026-12-15",
+      "priceCheckedAt": "2026-12-15T08:04:33+09:00",
+      "category": "겨울템",
+      "name": "스피디 양면발열 손난로 겸용 보조배터리 5200mAh",
+      "note": "주머니 난로 + 5200mAh 보조배터리 2in1",
+      "listPrice": 29660,
+      "salePrice": 8990,
+      "url": "https://link.coupang.com/a/juiWfBmYA8",
+      "image": "assets/item-2026-12-15-deal.jpg"
+    },
+    {
+      "id": "deal-2026-12-15",
+      "added": "2026-12-15",
+      "priceCheckedAt": "2026-12-15T08:04:33+09:00",
+      "category": "사무용품",
+      "name": "셀루미 카본 히팅 필름 데스크 매트 (매트블랙)",
+      "note": "책상 3면 온열 + USB 충전·폰 거치까지 되는 데스크 매트",
+      "listPrice": 109820,
+      "salePrice": 29800,
+      "url": "https://link.coupang.com/a/juiQ3gsqY0",
+      "image": "assets/item-2026-12-15-celumi.jpg"
+    },
+    {
       "id": "homplanet-humidifier-4l-rd210",
       "added": "2026-12-14",
       "category": "생활가전",
