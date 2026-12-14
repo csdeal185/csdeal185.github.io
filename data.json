@@ -1,0 +1,55 @@
+{
+  "brand": {
+    "handle": "csdeal185",
+    "title": "오늘의 가성비 · 핫딜 추천템 모음",
+    "lede": "매일 아침·저녁, 직접 찾아본 가성비템만 골라 담았어요.",
+    "instagram": "https://www.instagram.com/csdeal185",
+    "disclosure": "이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+  },
+  "items": [
+    {
+      "id": "homplanet-humidifier-4l-rd210",
+      "added": "2026-12-14",
+      "category": "생활가전",
+      "name": "홈플래닛 초음파 가습기 4L RD210 / 화이트",
+      "note": "4L 대용량에 6단계 습도 조절 · 12월 침실·거실에 딱",
+      "listPrice": 49500,
+      "salePrice": 23690,
+      "url": "https://link.coupang.com/a/jtpzKhfefY",
+      "image": "assets/humidifier-homplanet.jpg"
+    },
+    {
+      "id": "runiss-partition-heater-3side-gray",
+      "added": "2026-12-14",
+      "category": "겨울가전",
+      "name": "루니스 발난로 파티션 히터(+무릎담요) 3면 그레이",
+      "note": "3면으로 둘러싸 발등까지 · 무릎담요까지 세트",
+      "listPrice": 59900,
+      "salePrice": 33310,
+      "url": "https://link.coupang.com/a/jtpA4kY95U",
+      "image": "assets/foot-heater-runiss.jpg"
+    },
+    {
+      "id": "hanil-electric-blanket-double",
+      "added": "2026-12-14",
+      "category": "침구",
+      "name": "한일의료기 탄소열선 프리미엄 전기요 그레이 민들레 더블 2인용 (135×180cm)",
+      "note": "탄소열선 더블 2인용 · 국내생산 A/S 1년",
+      "listPrice": 79900,
+      "salePrice": 35890,
+      "url": "https://link.coupang.com/a/jsGvOHVFJY",
+      "image": "assets/electric-blanket-hanil.jpg"
+    },
+    {
+      "id": "thermos-new-daily-tumbler-500-choco",
+      "added": "2026-12-14",
+      "category": "텀블러",
+      "name": "써모스 뉴 데일리 원터치 텀블러 500ml 초코 (JNL-505K)",
+      "note": "한 손 원터치 뚜껑 · 500ml 가방에 쏙 들어가는 크기",
+      "listPrice": 39500,
+      "salePrice": 25920,
+      "url": "https://link.coupang.com/a/jsGy5pbSZU",
+      "image": "assets/tumbler-thermos.jpg"
+    }
+  ]
+}
