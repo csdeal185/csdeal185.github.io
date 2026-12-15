@@ -8,9 +8,21 @@
   },
   "items": [
     {
+      "id": "1-6l-d3-2026-12-15",
+      "added": "2026-12-15",
+      "priceCheckedAt": "2026-12-15T19:15:02+09:00",
+      "category": "생활가전",
+      "name": "리치매직 제습기 1.6L, D3",
+      "note": "원룸 창문 결로·실내건조 잡는 1.6L 소형 제습기",
+      "listPrice": 198500,
+      "salePrice": 49800,
+      "url": "https://link.coupang.com/a/ju4SbfCYdU",
+      "image": "assets/item-2026-12-15-deal.jpg"
+    },
+    {
       "id": "5200mah-2026-12-15",
       "added": "2026-12-15",
-      "priceCheckedAt": "2026-12-15T08:04:33+09:00",
+      "priceCheckedAt": "2026-12-15T19:32+09:00",
       "category": "겨울템",
       "name": "스피디 양면발열 손난로 겸용 보조배터리 5200mAh",
       "note": "주머니 난로 + 5200mAh 보조배터리 2in1",
@@ -22,7 +34,7 @@
     {
       "id": "deal-2026-12-15",
       "added": "2026-12-15",
-      "priceCheckedAt": "2026-12-15T08:04:33+09:00",
+      "priceCheckedAt": "2026-12-15T19:32+09:00",
       "category": "사무용품",
       "name": "셀루미 카본 히팅 필름 데스크 매트 (매트블랙)",
       "note": "책상 3면 온열 + USB 충전·폰 거치까지 되는 데스크 매트",
@@ -41,7 +53,7 @@
       "salePrice": 23690,
       "url": "https://link.coupang.com/a/jtpzKhfefY",
       "image": "assets/humidifier-homplanet.jpg",
-      "priceCheckedAt": "2026-12-14T19:16+09:00"
+      "priceCheckedAt": "2026-12-15T19:32+09:00"
     },
     {
       "id": "runiss-partition-heater-3side-gray",
@@ -53,7 +65,7 @@
       "salePrice": 33310,
       "url": "https://link.coupang.com/a/jtpA4kY95U",
       "image": "assets/foot-heater-runiss.jpg",
-      "priceCheckedAt": "2026-12-14T19:06+09:00"
+      "priceCheckedAt": "2026-12-15T19:32+09:00"
     },
     {
       "id": "hanil-electric-blanket-double",
@@ -65,7 +77,7 @@
       "salePrice": 35890,
       "url": "https://link.coupang.com/a/jsGvOHVFJY",
       "image": "assets/electric-blanket-hanil.jpg",
-      "priceCheckedAt": "2026-12-14T09:17+09:00"
+      "priceCheckedAt": "2026-12-15T19:32+09:00"
     },
     {
       "id": "thermos-new-daily-tumbler-500-choco",
@@ -74,10 +86,10 @@
       "name": "써모스 뉴 데일리 원터치 텀블러 500ml 초코 (JNL-505K)",
       "note": "한 손 원터치 뚜껑 · 500ml 가방에 쏙 들어가는 크기",
       "listPrice": 39500,
-      "salePrice": 25920,
+      "salePrice": 26510,
       "url": "https://link.coupang.com/a/jsGy5pbSZU",
       "image": "assets/tumbler-thermos.jpg",
-      "priceCheckedAt": "2026-12-14T08:39+09:00"
+      "priceCheckedAt": "2026-12-15T19:32+09:00"
     }
   ]
 }
