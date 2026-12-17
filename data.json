@@ -8,9 +8,21 @@
   },
   "items": [
     {
+      "id": "ninja-blast-bc151-2026-12-17",
+      "added": "2026-12-17",
+      "priceCheckedAt": "2026-12-17T19:14:27+09:00",
+      "category": "주방가전",
+      "name": "닌자 블라스트 포터블 블렌더 BC151KRWH (화이트)",
+      "note": "530ml 컵째 갈아 마시는 무선 블렌더 · USB-C 충전 · 30초 원터치",
+      "listPrice": 119900,
+      "salePrice": 59310,
+      "url": "https://link.coupang.com/a/jyoBp8lxjU",
+      "image": "assets/item-2026-12-17-ninja.jpg"
+    },
+    {
       "id": "complyf-neck-heater-2026-12-17",
       "added": "2026-12-17",
-      "priceCheckedAt": "2026-12-17T08:13:04+09:00",
+      "priceCheckedAt": "2026-12-17T19:14:27+09:00",
       "category": "겨울템",
       "name": "컴프라이프 휴대용 넥히터 CPT88NH (WHITE)",
       "note": "3단 온도 37/45/55℃ · 8,000mAh 내장 목걸이 온열기",
@@ -22,7 +34,7 @@
     {
       "id": "rynovex-usb-blanket-2026-12-17",
       "added": "2026-12-17",
-      "priceCheckedAt": "2026-12-17T08:13:04+09:00",
+      "priceCheckedAt": "2026-12-17T19:14:27+09:00",
       "category": "겨울템",
       "name": "RYNOVEX 자카드 USB 온열담요 9구역 (150×80cm)",
       "note": "9구역 발열 USB 숄담요 · 1m 연장선 포함",
@@ -34,31 +46,31 @@
     {
       "id": "hotbang-heating-tent-2026-12-16",
       "added": "2026-12-16",
-      "priceCheckedAt": "2026-12-17T08:13:04+09:00",
+      "priceCheckedAt": "2026-12-17T19:14:27+09:00",
       "category": "겨울템",
       "name": "핫방 프리미엄 원터치 모던 난방텐트 2인용 (+보관가방)",
       "note": "원터치로 펴는 침대형 난방텐트 · 침대 위 미니 난방실",
       "listPrice": 46000,
-      "salePrice": 21150,
+      "salePrice": 20680,
       "url": "https://link.coupang.com/a/jwJVL747RA",
       "image": "assets/item-2026-12-16-tent.jpg"
     },
     {
       "id": "v3-2026-12-16",
       "added": "2026-12-16",
-      "priceCheckedAt": "2026-12-17T08:13:04+09:00",
+      "priceCheckedAt": "2026-12-17T19:14:27+09:00",
       "category": "건강가전",
       "name": "풀리오 목 어깨 두드림 온열 마사지기 V3",
       "note": "두드림+주무름+온열 무선 목어깨 마사지기",
       "listPrice": 266000,
-      "salePrice": 106160,
+      "salePrice": 98720,
       "url": "https://link.coupang.com/a/jvXyfkS256",
       "image": "assets/item-2026-12-16-deal.jpg"
     },
     {
       "id": "nutz-hd-03a-2026-12-16",
       "added": "2026-12-16",
-      "priceCheckedAt": "2026-12-17T08:13:04+09:00",
+      "priceCheckedAt": "2026-12-17T19:14:27+09:00",
       "category": "생활가전",
       "name": "Nutz(너츠) 의류 건조기 HD-03A",
       "note": "옷걸이형 UV살균 미니 건조기 · 1.5kg",
@@ -70,7 +82,7 @@
     {
       "id": "1-6l-d3-2026-12-15",
       "added": "2026-12-15",
-      "priceCheckedAt": "2026-12-17T08:13:04+09:00",
+      "priceCheckedAt": "2026-12-17T19:14:27+09:00",
       "category": "생활가전",
       "name": "리치매직 제습기 1.6L, D3",
       "note": "원룸 창문 결로·실내건조 잡는 1.6L 소형 제습기",
@@ -82,7 +94,7 @@
     {
       "id": "5200mah-2026-12-15",
       "added": "2026-12-15",
-      "priceCheckedAt": "2026-12-17T08:13:04+09:00",
+      "priceCheckedAt": "2026-12-17T19:14:27+09:00",
       "category": "겨울템",
       "name": "스피디 양면발열 손난로 겸용 보조배터리 5200mAh",
       "note": "주머니 난로 + 5200mAh 보조배터리 2in1",
@@ -94,7 +106,7 @@
     {
       "id": "deal-2026-12-15",
       "added": "2026-12-15",
-      "priceCheckedAt": "2026-12-17T08:13:04+09:00",
+      "priceCheckedAt": "2026-12-17T19:14:27+09:00",
       "category": "사무용품",
       "name": "셀루미 카본 히팅 필름 데스크 매트 (매트블랙)",
       "note": "책상 3면 온열 + USB 충전·폰 거치까지 되는 데스크 매트",
@@ -113,7 +125,7 @@
       "salePrice": 23690,
       "url": "https://link.coupang.com/a/jtpzKhfefY",
       "image": "assets/humidifier-homplanet.jpg",
-      "priceCheckedAt": "2026-12-17T08:13:04+09:00"
+      "priceCheckedAt": "2026-12-17T19:14:27+09:00"
     },
     {
       "id": "runiss-partition-heater-3side-gray",
@@ -122,10 +134,10 @@
       "name": "루니스 발난로 파티션 히터(+무릎담요) 3면 그레이",
       "note": "3면으로 둘러싸 발등까지 · 무릎담요까지 세트",
       "listPrice": 59900,
-      "salePrice": 33310,
+      "salePrice": 35700,
       "url": "https://link.coupang.com/a/jtpA4kY95U",
       "image": "assets/foot-heater-runiss.jpg",
-      "priceCheckedAt": "2026-12-17T08:13:04+09:00"
+      "priceCheckedAt": "2026-12-17T19:14:27+09:00"
     },
     {
       "id": "hanil-electric-blanket-double",
@@ -137,7 +149,7 @@
       "salePrice": 35890,
       "url": "https://link.coupang.com/a/jsGvOHVFJY",
       "image": "assets/electric-blanket-hanil.jpg",
-      "priceCheckedAt": "2026-12-17T08:13:04+09:00"
+      "priceCheckedAt": "2026-12-17T19:14:27+09:00"
     },
     {
       "id": "thermos-new-daily-tumbler-500-choco",
@@ -149,7 +161,7 @@
       "salePrice": 25920,
       "url": "https://link.coupang.com/a/jsGy5pbSZU",
       "image": "assets/tumbler-thermos.jpg",
-      "priceCheckedAt": "2026-12-17T08:13:04+09:00"
+      "priceCheckedAt": "2026-12-17T19:14:27+09:00"
     }
   ]
 }
